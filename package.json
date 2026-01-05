@@ -1,0 +1,27 @@
+{
+  "name": "xray",
+  "version": "1.0.0",
+  "description": "X-Ray SDK and API for debugging non-deterministic, multi-step algorithmic systems",
+  "private": true,
+  "workspaces": [
+    "sdk",
+    "api",
+    "example"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev:api": "npm run dev --workspace=@xray/api",
+    "dev:example": "npm run dev --workspace=@xray/example",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
