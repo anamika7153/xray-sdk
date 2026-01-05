@@ -4,19 +4,19 @@ A debugging system for non-deterministic, multi-step algorithmic pipelines. X-Ra
 
 ## Live Demo
 
-**Deployed API:** https://xray-api-9u8a.onrender.com
+**Deployed API:** https://xray-api-l52o.onrender.com
 
 ```bash
 # Health check
-curl https://xray-api-9u8a.onrender.com/health
+curl https://xray-api-l52o.onrender.com/health
 
 # Create a trace
-curl -X POST https://xray-api-9u8a.onrender.com/api/v1/traces \
+curl -X POST https://xray-api-l52o.onrender.com/api/v1/traces \
   -H "Content-Type: application/json" \
   -d '{"pipeline_name": "test", "input": {"product": "laptop stand"}}'
 
 # List traces
-curl https://xray-api-9u8a.onrender.com/api/v1/traces
+curl https://xray-api-l52o.onrender.com/api/v1/traces
 ```
 
 ## Quick Start
